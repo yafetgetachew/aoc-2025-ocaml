@@ -65,4 +65,3 @@ let () =
   let max_list = List.map (fun l -> max_12 12 (into_list l)) banks in
   let sum = max_list |> List.map digits |> List.fold_left ( + ) 0 in
   Printf.printf "%d" sum
-
